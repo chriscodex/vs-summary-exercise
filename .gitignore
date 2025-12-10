@@ -1,0 +1,14 @@
+# genera un gitignore file
+__pycache__/
+*.pyc
+env/
+venv/
+.DS_Store
+client/node_modules/
+node_modules/
+dist/
+build/
+*.log
+.idea/
+.vscode/
+*.sqlite3 
